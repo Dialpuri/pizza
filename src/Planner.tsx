@@ -289,8 +289,9 @@ export function Planner({
                   <button onClick={download}>Add to calendar</button>
                 </div>
                 <small>
-                  Import the .ics file for a reminder at each step. Alerts
-                  depend on your calendar settings.
+                  Prep and bake times round down to five-minute marks. Import
+                  the .ics file for a reminder at each step. Alerts depend on
+                  your calendar settings.
                 </small>
               </>
             )

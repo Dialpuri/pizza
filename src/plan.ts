@@ -26,7 +26,9 @@ export function schedule(
 ) {
   const steps: Step[] = [];
   function add(before: number, title: string, detail: string) {
-    steps.push({ at: new Date(+dinner - before * 60000), title, detail });
+    const at = new Date(+dinner - before * 60000);
+    if (before > 0) at.setTime(+at - (at.getMinutes() % 5) * 60000);
+    steps.push({ at, title, detail });
   }
   const shape = bake + 10;
   const preheat = shape + 60;
