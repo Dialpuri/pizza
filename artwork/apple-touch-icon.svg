@@ -23,8 +23,8 @@
     <path id="j" d="M102 57C102 76 109 95 100 111C93 125 66 126 63 103"/>
     <path id="cap" d="M76 58Q98 51 122 56"/>
   </defs>
-  <rect width="180" height="180" fill="#124839"/>
-  <circle cx="90" cy="94" r="81" fill="#0b3728"/>
+  <rect width="180" height="180" fill="#be3220"/>
+  <circle cx="90" cy="94" r="81" fill="#8b2317"/>
   <path fill="url(#crust)" d="M89 9C112 7 138 20 151 35C165 51 173 74 170 97C170 119 155 143 137 155C119 169 94 175 71 168C50 165 28 148 19 130C6 108 7 81 14 61C22 42 34 26 54 18C68 11 76 11 89 9Z"/>
   <use xlink:href="#char"/>
   <use xlink:href="#char" transform="rotate(54 90 90)"/>
@@ -56,4 +56,15 @@
     <path stroke="#ff9160" stroke-width="3.4" d="M74 54Q90 47 113 50M98 67L99 87M97 103Q94 114 82 116M59 101Q60 109 66 113"/>
     <path stroke="#92230d" stroke-width="3" d="M111 82L111 92M93 126L86 128M116 63L122 62"/>
   </g>
+  <g fill="none" stroke-linecap="round">
+    <defs><path id="honey" d="M39 70C43 60 92 29 104 32C114 35 34 84 35 96C37 109 132 38 139 54C145 67 46 114 55 129C61 139 137 75 146 83C155 91 85 132 87 143C89 151 130 124 140 115" fill="none"/></defs>
+    <use xlink:href="#honey" stroke="#b65804" stroke-width="3.4" opacity=".6"/>
+    <use xlink:href="#honey" stroke="#ffa711" stroke-width="2.6"/>
+    <use xlink:href="#honey" stroke="#ffe884" stroke-width=".9" transform="translate(0 -.8)"/>
+  </g>
+  <g fill="#ffad12" stroke="#df7a07" stroke-width="1">
+    <circle cx="39" cy="70" r="3.1"/><circle cx="140" cy="115" r="3.6"/>
+    <circle cx="133" cy="125" r="1.7"/><circle cx="48" cy="89" r="2.4"/>
+  </g>
+  <path stroke="#fff4b1" stroke-linecap="round" stroke-width="1.6" d="M37.5 69l1-1M138 114l1-1M47 88h.5"/>
 </svg>
