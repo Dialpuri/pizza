@@ -1,0 +1,23 @@
+{
+  "name": "jordinios-pizza",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build --base=./ --outDir=docs",
+    "test": "node --experimental-strip-types --test tests/*.mjs",
+    "format": "prettier --write .",
+    "check": "prettier --check ."
+  },
+  "dependencies": {
+    "react": "^19",
+    "react-dom": "^19"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "prettier": "^3.10.3",
+    "typescript": "^5.8",
+    "vite": "^7"
+  }
+}
