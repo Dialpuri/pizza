@@ -1,3 +1,4 @@
+import { Planner } from "./Planner";
 import { useState, useEffect } from "react";
 import { createRoot } from "react-dom/client";
 import { Icon } from "./Icon";
@@ -122,12 +123,18 @@ function App() {
   const [checked, setChecked] = useState<string[]>([]),
     [copied, setCopied] = useState(false);
   const [method, setMethod] = useState(false);
+  const [planning, setPlanning] = useState(false);
   useEffect(() => {
-    const scroll = () =>
+    const scroll = () => {
+      setPlanning(
+        document.getElementById("planner")!.getBoundingClientRect().top <
+          innerHeight * 0.55,
+      );
       setMethod(
         document.getElementById("method")!.getBoundingClientRect().top <
           innerHeight * 0.55,
       );
+    };
     scroll();
     window.addEventListener("scroll", scroll);
     return () => window.removeEventListener("scroll", scroll);
@@ -178,6 +185,12 @@ function App() {
           maximumFractionDigits: i === 2 && batch.weights[i] < 1 ? 2 : 1,
         }) + " g"
       : "—";
+  function choose(mode: boolean) {
+    if (mode !== sameDay) {
+      setSameDay(mode);
+      change(count, weight, extra);
+    }
+  }
   async function copy() {
     const list = [
       "Jordinios Pizza • " +
@@ -200,9 +213,15 @@ function App() {
         <a className="brand" href="#calculator">
           Jordinios Pizza
         </a>
+        <a href="#planner" className="mobilePlan">
+          Planner
+        </a>
         <nav>
-          <a className={method ? "" : "active"} href="#calculator">
+          <a className={planning || method ? "" : "active"} href="#calculator">
             Calculator
+          </a>
+          <a href="#planner" className={planning && !method ? "active" : ""}>
+            Planner
           </a>
           <a className={method ? "active" : ""} href="#method">
             Method
@@ -268,12 +287,7 @@ function App() {
                 <button
                   key={name}
                   aria-pressed={sameDay === Boolean(i)}
-                  onClick={() => {
-                    if (sameDay !== Boolean(i)) {
-                      setSameDay(Boolean(i));
-                      change(count, weight, extra);
-                    }
-                  }}
+                  onClick={() => choose(Boolean(i))}
                 >
                   {name}
                 </button>
@@ -419,6 +433,16 @@ function App() {
             </div>
           </section>
         </div>
+        <Planner
+          sameDay={sameDay}
+          choose={choose}
+          portion={portion}
+          ingredients={[
+            portion,
+            ...data.map(([, name], i) => name + " — " + amount(i)),
+          ].join("\n")}
+          custom={custom}
+        />
         <section id="method">
           <h2>
             Method<span>.</span>

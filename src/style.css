@@ -679,3 +679,218 @@ footer {
     top: 10px;
   }
 }
+.mobilePlan {
+  font-size: 13px;
+  color: var(--red);
+  font-weight: 650;
+  padding: 14px 4px;
+}
+#planner {
+  padding-top: 38px;
+}
+#planner h2 {
+  font-size: 36px;
+  margin-bottom: 22px;
+}
+.planGrid {
+  display: grid;
+  gap: 18px;
+  align-items: start;
+  grid-template-columns: minmax(0, 1fr);
+}
+.planGrid .card {
+  min-width: 0;
+}
+.planControls h3,
+.timeline h3 {
+  font-size: 24px;
+}
+.dates {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: 8px;
+  margin: 10px 0;
+}
+.planControls label {
+  font-size: 14px;
+  font-weight: 650;
+}
+.dates input,
+.planControls select {
+  background: var(--paper);
+  border: 1px solid #daccb6;
+  border-radius: 10px;
+  padding: 10px 6px;
+  min-height: 46px;
+  font: 500 16px Inter;
+  color: inherit;
+}
+.dates input {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  margin-top: 5px;
+  appearance: none;
+}
+.planChoice {
+  justify-content: space-between;
+  text-align: left;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 11px 14px;
+  margin-top: 12px;
+  color: var(--ink);
+}
+.planChoice[aria-pressed="true"] {
+  background: #fff2e8;
+  color: var(--red);
+  border-color: var(--red);
+}
+.planChoice small {
+  display: block;
+  margin-top: 2px;
+}
+.planChoice + small,
+.actions + small {
+  margin-top: 10px;
+}
+.planControls details {
+  border-top: 1px solid var(--line);
+  margin-top: 18px;
+}
+.planControls summary {
+  cursor: pointer;
+  padding: 15px 0;
+  font-weight: 650;
+}
+.planControls details label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.special {
+  background: #f9ecd4;
+  border-radius: 14px;
+  padding: 17px 18px 8px;
+  margin-top: 8px;
+  font-size: 14px;
+}
+.special span {
+  color: var(--red);
+  font-size: 11px;
+  text-transform: uppercase;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+.special h3 {
+  margin: 8px 0;
+}
+.timeline ul {
+  padding: 0;
+  margin: 20px 0 4px;
+  list-style: none;
+}
+.timeline li {
+  padding: 0 0 18px 22px;
+  counter-increment: none;
+  border-left: 1px dashed #d2baa4;
+  margin-left: 6px;
+  line-height: 1.4;
+}
+.timeline li:last-child {
+  border-color: transparent;
+}
+.timeline li:before {
+  content: "";
+  width: 11px;
+  height: 11px;
+  left: -6px;
+  top: 4px;
+  background: var(--red);
+}
+.timeline time {
+  color: var(--red);
+  font-size: 13px;
+  font-weight: 650;
+  display: block;
+}
+.timeline strong {
+  color: var(--ink);
+}
+.timeline small {
+  display: block;
+}
+.late {
+  padding: 12px;
+  border-radius: 10px;
+  background: #fae9dd;
+  font-size: 14px;
+}
+.actions {
+  display: flex;
+  gap: 8px;
+}
+.actions button {
+  flex: 1;
+  border-radius: 24px;
+  border: 1px solid var(--red);
+  padding: 6px;
+}
+.actions button:first-child {
+  background: var(--red);
+  color: white;
+}
+@media (max-width: 370px) {
+  .print svg {
+    display: none;
+  }
+  .print {
+    padding: 0 9px;
+  }
+  .dates {
+    grid-template-columns: 1fr;
+  }
+}
+@media (min-width: 760px) {
+  .mobilePlan {
+    display: none;
+  }
+  .planGrid {
+    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.16fr);
+    gap: clamp(18px, 2vw, 28px);
+  }
+  #planner {
+    margin-top: 44px;
+    border-top: 1px solid var(--line);
+  }
+}
+@media (min-width: 960px) {
+  .timeline time {
+    float: right;
+    margin-left: 10px;
+  }
+  .timeline li {
+    padding-bottom: 21px;
+  }
+}
+@media print {
+  .mobilePlan,
+  .planControls,
+  .actions,
+  .actions + small {
+    display: none;
+  }
+  #planner {
+    break-before: page;
+    margin: 0;
+    padding: 0;
+  }
+  #method {
+    break-before: page;
+  }
+  .planGrid {
+    display: block;
+  }
+}
