@@ -1,41 +1,59 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 180 180">
   <defs>
-    <g id="tomato">
-      <circle cy="1" r="10" fill="#cd702c"/>
-      <circle r="9.8" fill="#b22a17"/>
-      <circle r="8" fill="#ed4221"/>
-      <path fill="#ff9a56" d="M-6-2Q-4-8 2-6L0-2ZM4-5Q9 0 4 5L2 1ZM1 6Q-5 7-6 0L-2 2Z"/>
-      <path stroke="#fff1aa" stroke-width="1.5" stroke-linecap="round" d="M-3-4l1 1M5 0h-1M-2 4l1-1"/>
-    </g>
+    <radialGradient id="crust">
+      <stop offset=".76" stop-color="#ad4d19"/>
+      <stop offset=".87" stop-color="#ffcc6b"/>
+      <stop offset=".95" stop-color="#ed9036"/>
+      <stop offset="1" stop-color="#b54c18"/>
+    </radialGradient>
+    <linearGradient id="pepper" x2=".3" y2="1">
+      <stop stop-color="#fa4021"/>
+      <stop offset="1" stop-color="#cb1d0f"/>
+    </linearGradient>
     <g id="basil">
-      <path fill="#477440" d="M0 0Q-14-13 0-24Q14-13 0 0"/>
-      <path fill="#84a74d" d="M0-2Q-11-13 0-24Z"/>
+      <path fill="#195734" d="M0 0C-20-3-19-21-5-33C12-26 15-7 0 0"/>
+      <path fill="#58a239" d="M-1-3Q-19-10-5-33Q-2-21-1-3"/>
+      <path fill="#39842a" d="M-5-33Q13-22 1-3Z"/>
+      <path fill="none" stroke="#abd04c" stroke-width="1.5" d="M0-3Q0-17-5-29M0-11L-8-16M-2-18L4-24"/>
     </g>
+    <g id="char" fill="#813412">
+      <ellipse cx="85" cy="19" rx="6" ry="3"/><circle cx="95" cy="17" r="2"/>
+      <ellipse cx="111" cy="22" rx="3.5" ry="2.3"/>
+    </g>
+    <path id="j" d="M102 57C102 76 109 95 100 111C93 125 66 126 63 103"/>
+    <path id="cap" d="M76 58Q98 51 122 56"/>
   </defs>
-  <rect width="180" height="180" fill="#be3220"/>
-  <path d="M18 55Q90 5 162 55L98 162Q90 174 82 162Z" fill="#962817"/>
-  <path d="M18 50Q90 0 162 50L98 157Q90 169 82 157Z" fill="#ffc073"/>
-  <path d="M23 52Q90 8 157 52L96 151Q90 161 84 151Z" fill="#e35a24"/>
-  <path d="M27 53Q90 10 153 53L118 111Q113 118 111 126V137Q106 146 103 136L95 149Q90 157 85 149L56 101Q50 107 49 100V90Z" fill="#fff1bd"/>
-  <path d="M23 48Q90 7 157 48" fill="none" stroke="#b45521" stroke-width="26" stroke-linecap="round"/>
-  <path d="M23 44Q90 4 157 44" fill="none" stroke="#f7ad51" stroke-width="25" stroke-linecap="round"/>
-  <path d="M19 43Q32 32 45 30M59 24Q90 14 117 23M140 31L152 37" fill="none" stroke="#ffdb89" stroke-width="6" stroke-linecap="round"/>
-  <g fill="#c5772d">
-    <ellipse cx="36" cy="42" rx="5" ry="3"/><circle cx="48" cy="36" r="2"/>
-    <ellipse cx="78" cy="28" rx="4" ry="2"/><circle cx="102" cy="24" r="3"/>
-    <ellipse cx="133" cy="36" rx="5" ry="2.5"/><circle cx="154" cy="46" r="3"/>
+  <rect width="180" height="180" fill="#124839"/>
+  <circle cx="90" cy="94" r="81" fill="#0b3728"/>
+  <path fill="url(#crust)" d="M89 9C112 7 138 20 151 35C165 51 173 74 170 97C170 119 155 143 137 155C119 169 94 175 71 168C50 165 28 148 19 130C6 108 7 81 14 61C22 42 34 26 54 18C68 11 76 11 89 9Z"/>
+  <use xlink:href="#char"/>
+  <use xlink:href="#char" transform="rotate(54 90 90)"/>
+  <use xlink:href="#char" transform="rotate(101 90 90)"/>
+  <use xlink:href="#char" transform="rotate(158 90 90)"/>
+  <use xlink:href="#char" transform="rotate(219 90 90)"/>
+  <use xlink:href="#char" transform="rotate(270 90 90)"/>
+  <use xlink:href="#char" transform="rotate(313 90 90)"/>
+  <circle cx="90" cy="90" r="65" fill="#d64415"/>
+  <path fill="#ffcf60" d="M55 41Q72 29 89 30T119 37Q125 46 136 49Q149 60 148 78Q156 96 146 111Q143 132 123 138Q108 156 87 148Q72 155 56 139Q34 129 35 111Q22 94 34 77Q31 59 47 54Z"/>
+  <path fill="#fff2bd" d="M42 73Q43 51 68 50Q82 30 99 41Q118 35 127 53Q145 65 136 84Q151 98 130 114Q125 137 106 132Q88 149 71 135Q51 136 46 116Q33 98 43 90Z"/>
+  <g fill="#e78b24">
+    <circle cx="81" cy="84" r="4"/><circle cx="74" cy="91" r="2"/>
+    <circle cx="122" cy="76" r="3"/><circle cx="45" cy="110" r="3"/>
+    <circle cx="94" cy="139" r="3"/><circle cx="46" cy="61" r="4"/>
+    <circle cx="66" cy="43" r="3"/><circle cx="140" cy="88" r="4"/>
   </g>
-  <g fill="#f6bd57"><circle cx="55" cy="79" r="4"/><circle cx="83" cy="88" r="3"/><circle cx="118" cy="90" r="3"/><circle cx="89" cy="136" r="3"/><circle cx="96" cy="46" r="3"/></g>
-  <use xlink:href="#basil" transform="translate(61 52) rotate(-76) scale(.8)"/>
-  <use xlink:href="#basil" transform="translate(61 52) rotate(51) scale(.82)"/>
-  <use xlink:href="#basil" transform="translate(120 81) rotate(62) scale(.73)"/>
-  <use xlink:href="#tomato" transform="translate(60 65) rotate(35)"/>
-  <use xlink:href="#tomato" transform="translate(80 63) rotate(82)"/>
-  <use xlink:href="#tomato" transform="translate(100 63)"/>
-  <use xlink:href="#tomato" transform="translate(120 65) rotate(50)"/>
-  <use xlink:href="#tomato" transform="translate(101 82) rotate(24)"/>
-  <use xlink:href="#tomato" transform="translate(101 101) rotate(80)"/>
-  <use xlink:href="#tomato" transform="translate(91 117) rotate(45)"/>
-  <use xlink:href="#tomato" transform="translate(74 110) rotate(-20)"/>
-  <use xlink:href="#tomato" transform="translate(69 92) rotate(63)"/>
+  <use xlink:href="#basil" transform="translate(62 85) rotate(-48) scale(.91)"/>
+  <use xlink:href="#basil" transform="translate(62 85) rotate(25) scale(.62)"/>
+  <use xlink:href="#basil" transform="translate(118 116) rotate(45) scale(.87)"/>
+  <use xlink:href="#basil" transform="translate(118 116) rotate(148) scale(.6)"/>
+  <g fill="none" stroke-linecap="round">
+    <g stroke="#a8290f" stroke-width="20" transform="translate(0 2)">
+      <use xlink:href="#j"/><use xlink:href="#cap"/>
+    </g>
+    <g stroke="url(#pepper)" stroke-width="18">
+      <use xlink:href="#j"/><use xlink:href="#cap"/>
+    </g>
+    <path stroke="#ff9160" stroke-width="3.4" d="M74 54Q90 47 113 50M98 67L99 87M97 103Q94 114 82 116M59 101Q60 109 66 113"/>
+    <path stroke="#92230d" stroke-width="3" d="M111 82L111 92M93 126L86 128M116 63L122 62"/>
+  </g>
 </svg>
